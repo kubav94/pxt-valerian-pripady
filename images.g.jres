@@ -1,0 +1,262 @@
+{
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    },
+    "valerian_idle": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAA8A4AAAAAAADwDgBQVQXw4P7evVtVhfjg/t7dW1WF+OD+3t1rVgUA4P7e32tWBQDg/t7dbVaF+ADw3t1dVYX4APDe3V1VBfAAAA7dDQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "valerian_idle"
+    },
+    "valerian_walk_1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAA8A4AAAAA8ADwDgBQVQX44P7evVtVhfjg/t7dW1WFAOD+3t1rVgUA4P7e32tWBQDg/t7dbVaFAADw3t1dVYX4APDe3V1VBfgAAA7dDQAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "valerian_walk_1"
+    },
+    "valerian_walk_2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAA8A4AAAAAAADwDgBQVQUA4P7evVtVBfDg/t7dW1WF+OD+3t1rVoX44P7e32tWhfjg/t7dbVaF+ADw3t1dVQXwAPDe3V1VBQAAAA7dDQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "valerian_walk_2"
+    },
+    "valerian_jump": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAA8A4ABQAAAADwDgBQVQX44P7evVtVhfjg/t7dW1WFAOD+3t1rVgUA4P7e32tWBQDg/t7dbVaFAADw3t1dVYX4APDe3V1VBfgAAA7dBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "valerian_jump"
+    },
+    "valerian_idle_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA7dDQAAAADw3t1dVQXwAPDe3V1Vhfjg/t7dbVaF+OD+3t9rVgUA4P7e3WtWBQDg/t7dW1WF+OD+3r1bVYX4APAOAFBVBfAA8A4AAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "valerian_idle_left"
+    },
+    "valerian_walk_1_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA7dDQAA8ADw3t1dVQX4APDe3V1Vhfjg/t7dbVaFAOD+3t9rVgUA4P7e3WtWBQDg/t7dW1WFAOD+3r1bVYX4APAOAFBVBfgA8A4AAAAA8AAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "valerian_walk_1_left"
+    },
+    "valerian_walk_2_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA7dDQAAAADw3t1dVQUAAPDe3V1VBfDg/t7dbVaF+OD+3t9rVoX44P7e3WtWhfjg/t7dW1WF+OD+3r1bVQXwAPAOAFBVBQAA8A4AAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "valerian_walk_2_left"
+    },
+    "valerian_jump_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA7dBQAAAADw3t1dVQX4APDe3V1Vhfjg/t7dbVaFAOD+3t9rVgUA4P7e3WtWBQDg/t7dW1WFAOD+3r1bVYX4APAOAFBVBfgA8A4ABQAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "valerian_jump_left"
+    },
+    "valerian_top": {
+        "data": "hwQMAAwAAAAA4AAAAAAAAADvAAAAAAAAAO8AAFVVAADu7927VVUAAO7v3b1VVQAA7u/dvWZVAADu7/29ZlUAAO7v3d1mVQAAAO/d3VVVAAAA793dVVUAAADg0N0AAAAAAAAAAAAAAAA=",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "valerian_top"
+    },
+    "sofia_idle": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4O7uAAAAAADu7u5uZgbw4O7u7m5mdvfg7h7ubmZ29+Du3d1gZgYA4O7d3W1mBgDg3t3dbWZ29+De/d1tZnb3AN7d3W1mBvAA0N3dAAAAAAAA3QAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "sofia_idle"
+    },
+    "sofia_walk_1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4O7uAAAA8ADu7u5uZgb34O7u7m5mdvfg7h7ubmZ2AODu3d1gZgYA4O7d3W1mBgDg3t3dbWZ2AODe/d1tZnb3AN7d3W1mBvcA0N3dAAAA8AAA3QAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "sofia_walk_1"
+    },
+    "sofia_walk_2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4O7uAAAAAADu7u5uZgYA4O7u7m5mBvDg7h7ubmZ29+Du3d1gZnb34O7d3W1mdvfg3t3dbWZ29+De/d1tZgbwAN7d3W1mBgAA0N3dAAAAAAAA3QAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "sofia_walk_2"
+    },
+    "sofia_jump": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4O7uBgAAAADu7u5uZgb34O7u7m5mdvfg7h7ubmZ2AODu3d1gZgYA4O7d3W1mBgDg3t3dbWZ2AODe/d1tZnb3AN7d3W1mBvcA0N3dBgAAAAAA3QAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "sofia_jump"
+    },
+    "sofia_idle_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAADdAAAAAAAA0N3dAAAAAADe3d1tZgbw4N793W1mdvfg3t3dbWZ29+Du3d1tZgYA4O7d3WBmBgDg7h7ubmZ29+Du7u5uZnb3AO7u7m5mBvAA4O7uAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "sofia_idle_left"
+    },
+    "sofia_walk_1_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAADdAAAAAAAA0N3dAAAA8ADe3d1tZgb34N793W1mdvfg3t3dbWZ2AODu3d1tZgYA4O7d3WBmBgDg7h7ubmZ2AODu7u5uZnb3AO7u7m5mBvcA4O7uAAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "sofia_walk_1_left"
+    },
+    "sofia_walk_2_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAADdAAAAAAAA0N3dAAAAAADe3d1tZgYA4N793W1mBvDg3t3dbWZ29+Du3d1tZnb34O7d3WBmdvfg7h7ubmZ29+Du7u5uZgbwAO7u7m5mBgAA4O7uAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "sofia_walk_2_left"
+    },
+    "sofia_jump_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAADdAAAAAAAA0N3dBgAAAADe3d1tZgb34N793W1mdvfg3t3dbWZ2AODu3d1tZgYA4O7d3WBmBgDg7h7ubmZ2AODu7u5uZnb3AO7u7m5mBvcA4O7uBgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "sofia_jump_left"
+    },
+    "sofia_top": {
+        "data": "hwQMAAwAAAAAAAAAAAAAAADu7g4AAAAA4O7u7mZmAADu7u7uZmYAAO7u4e5mZgAA7t7dDWZmAADu3t3dZmYAAO7d3d1mZgAA7t3f3WZmAADg3d3dZmYAAADd3Q0AAAAAANANAAAAAAA=",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "sofia_top"
+    },
+    "ben_idle": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEREAAAAAABERESUmQkQQERERJSZiRhAREQEkJmJGEBE1N2dkQkAQESd3Z2ZCQBARP3dkJmJGABEnd2QmYkYAED93Z2ZCRAAANDdAAAAAAAAAA0AAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "ben_idle"
+    },
+    "ben_walk_1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEREAAAAEABERESUmQkYQERERJSZiRhAREQEkJmJAEBE1N2dkQkAQESd3Z2ZCQBARP3dkJmJAABEnd2QmYkYAED93Z2ZCRgAANDdAAAAEAAAAA0AAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "ben_walk_1"
+    },
+    "ben_walk_2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQEREAAAAAABERESUmQkAQERERJSZCRBAREQEkJmJGEBE1N2dkYkYQESd3Z2ZiRhARP3dkJmJGABEnd2QmQkQAED93Z2ZCQAAANDdAAAAAAAAAA0AAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "ben_walk_2"
+    },
+    "ben_jump": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQERECQAAAABERESUmQkYQERERJSZiRhAREQEkJmJAEBE1N2dkQkAQESd3Z2ZCQBARP3dkJmJAABEnd2QmYkYAED93Z2ZCRgAANDdCQAAAAAAAA0AAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "ben_jump"
+    },
+    "ben_idle_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADQAAAAAAANDdAAAAAABA/d2dmQkQAESd3ZCZiRhARP3dkJmJGEBEnd2dmQkAQETU3Z2RCQBAREQEkJmJGEBERESUmYkYAERERJSZCRAAQEREAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "ben_idle_left"
+    },
+    "ben_walk_1_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADQAAAAAAANDdAAAAEABA/d2dmQkYAESd3ZCZiRhARP3dkJmJAEBEnd2dmQkAQETU3Z2RCQBAREQEkJmJAEBERESUmYkYAERERJSZCRgAQEREAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "ben_walk_1_left"
+    },
+    "ben_walk_2_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADQAAAAAAANDdAAAAAABA/d2dmQkAAESd3ZCZCRBARP3dkJmJGEBEnd2dmYkYQETU3Z2RiRhAREQEkJmJGEBERESUmQkQAERERJSZCQAAQEREAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "ben_walk_2_left"
+    },
+    "ben_jump_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADQAAAAAAANDdCQAAAABA/d2dmQkYAESd3ZCZiRhARP3dkJmJAEBEnd2dmQkAQETU3Z2RCQBAREQEkJmJAEBERESUmYkYAERERJSZCRgAQERECQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "ben_jump_left"
+    },
+    "ben_top": {
+        "data": "hwQMAAwAAAAAAAAAAAAAAABERAQAAAAAQERERJmZAABEREREmZkAAERERACZmQAARETd3RmZAABE1NndmZkAAETU3w2ZmQAAQNTZDZmZAAAA1N/dmZkAAAAA3Q0AAAAAAADQAAAAAAA=",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "ben_top"
+    },
+    "novice_idle": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwMwAAAAAAADMzAyAiAjwwMzM3I2IyPzAzN3djY7I/MDc3d2NiAgAwNzd3YCICADA3P3djY7I/MDc3d2NiMj8AMzd3YCICPAAAN0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "novice_idle"
+    },
+    "novice_walk_1": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwMwAAAAA8ADMzAyAiAj8wMzM3I2IyPzAzN3djY7IAMDc3d2NiAgAwNzd3YCICADA3P3djY7IAMDc3d2NiMj8AMzd3YCICPwAAN0AAAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "novice_walk_1"
+    },
+    "novice_walk_2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwMwAAAAAAADMzAyAiAgAwMzM3I2ICPDAzN3djY7I/MDc3d2NiMj8wNzd3YCIyPzA3P3djY7I/MDc3d2NiAjwAMzd3YCICAAAAN0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "novice_walk_2"
+    },
+    "novice_jump": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwMwACAAAAADMzAyAiAj8wMzM3I2IyPzAzN3djY7IAMDc3d2NiAgAwNzd3YCICADA3P3djY7IAMDc3d2NiMj8AMzd3YCICPwAAN0ACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "novice_jump"
+    },
+    "novice_idle_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAN0AAAAAAADM3d2AiAjwwNzd3Y2IyPzA3P3djY7I/MDc3d2AiAgAwNzd3Y2ICADAzN3djY7I/MDMzNyNiMj8AMzMDICICPAAwMwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "novice_idle_left"
+    },
+    "novice_walk_1_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAN0AAAAA8ADM3d2AiAj8wNzd3Y2IyPzA3P3djY7IAMDc3d2AiAgAwNzd3Y2ICADAzN3djY7IAMDMzNyNiMj8AMzMDICICPwAwMwAAAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "novice_walk_1_left"
+    },
+    "novice_walk_2_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAN0AAAAAAADM3d2AiAgAwNzd3Y2ICPDA3P3djY7I/MDc3d2AiMj8wNzd3Y2IyPzAzN3djY7I/MDMzNyNiAjwAMzMDICICAAAwMwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "novice_walk_2_left"
+    },
+    "novice_jump_left": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAN0ACAAAAADM3d2AiAj8wNzd3Y2IyPzA3P3djY7IAMDc3d2AiAgAwNzd3Y2ICADAzN3djY7IAMDMzNyNiMj8AMzMDICICPwAwMwACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "novice_jump_left"
+    },
+    "novice_top": {
+        "data": "hwQMAAwAAAAAAAAAAAAAAADMDAAAAAAAwMzMAIiIAADMzMzdiIgAAMzc3d3oiAAAzN3d3YiIAADM3d0NiIgAAMzd393oiAAAzN3d3YiIAADA3N0NiIgAAADQDQAAAAAAAAAAAAAAAAA=",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "novice_top"
+    },
+    "clue_footprint": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAZmYAAAAAAGCZaQZgZgYAYJmZBpaZZgBgmWkGlplpAABmZgCWmWYAAAAAAGBmBgAAYGYGAAAAAACWmWYAAAAAAJaZaQAAAAAAlplmAAAAAABgZgYAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "clue_footprint"
+    },
+    "key_gold": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFBVAAAAAAAAVVQFAAAAAABFQFVVVQAAAFVUBQUFAAAAUFUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "key_gold"
+    },
+    "cipher_message": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAABEREREBAAAAwRERHwEAAAARHBHxAQAAABHBEREBAAAAEREc/wEAAAAREczxAQAAABERHB8BAAAAEcER8QEAAAARHBEfAQAAAMEREREBAAAAERERAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "cipher_message"
+    },
+    "laptop": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8PAAAA////vw8AAABvZva/DwAAAG9v/78PAAAAb2b/vw8AAABvb/a/DwAAAG9v/78PAAAAb2b2vw8AAABvb/+/DwAAAG9m/78PAAAA///2vw8AAAAAAAD/DwAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "laptop"
+    },
+    "usb_drive": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACwu7sLAAAAALDxHwsAAAAAsPEfCwAAAACw8R8LAAAAALDxHwsAAAAAsPEfCwAAAACwu7sLAAAAAACwsAAAAAAAAAC7AAAAAAAAALAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "usb_drive"
+    },
+    "detective_badge": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAVVAFAAAAAABVVVUAAAAAUFVVVQUAAABVVRFVBQAAAFBVVVUFAAAAAFVVVQAAAAAAVVAFAAAAAAAFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "detective_badge"
+    },
+    "book": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAO7u7u4OAAAATkREHg4AAABOQUEeDgAAAE5BQR4OAAAATkFBHg4AAABOQUEeDgAAAE5BQR4OAAAATkFBHg4AAABORETuDgAAAO7u7g4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "book"
+    },
+    "secret_map": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAN3d3d0NAAAALd3d3Q0AAADd0t3dDQAAAN0t3d0NAAAA3d3S3Q0AAADt3i3dDQAAAO3u3dINAAAA3e7d3Q0AAADd3d0tDQAAAN3d3d0NAAAA0N3d3QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "secret_map"
+    },
+    "door_locked": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAA4O7u7u7u7gDgRERERETkAODk7u7u7uQA4ORERETk5ADg5EREROTkAODkRERE5OQA4ORE9E/k5ADg5EREROTkAODkRERE5OQA4ORERETk5ADgRO7u7k7kAODuRERE5O4AAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "door_locked"
+    },
+    "checkpoint_flag": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8AICIi8v//DwAgIiIAAAAPACAiIgAAAA8AICIiAAAAAAAAIgIAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "checkpoint_flag"
+    },
+    "spikes": {
+        "data": "hwQQABAAAAAAAAAAAAAQuwAAAAAAELG7AAAAAACxu7sAAAAAABCxuwAAAAAAABC7AAAAAAAREbsAAAAAALC7uwAAAAAAELG7AAAAAAABELsAAAAAABARuwAAAAAAsLu7AAAAAAARsbsAAAAAAAAQuwAAAAAAEBG7AAAAAACxu7sAAAAAABCxuw==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "spikes"
+    },
+    "switch_off": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADw//8PAAAAAC8iIvIAAAAAL///8gAAAAAvL/LyAAAAAC8v8vIAAAAALy/y8gAAAAAvL/LyAAAAAC////IAAAAALyIi8gAAAADw//8PAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "switch_off"
+    },
+    "switch_on": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADw//8PAAAAAH93d/cAAAAAf///9wAAAAB/f/f3AAAAAH9/9/cAAAAAf3/39wAAAAB/f/f3AAAAAH////cAAAAAf3d39wAAAADw//8PAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "switch_on"
+    },
+    "server_rack": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAwMzMzMzMAADAwcHBwcEAAMDMzMzMzAAAwMfCx8fHAADAzMzMzMwAAMDBwcHBwQAAwMzMzMzMAADAwcHBwcEAAMDMzMzMzAAAwMzMzMzMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "server_rack"
+    },
+    "exit_portal": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAkJkJAAAAAJCZmZkJAAAAmRkRkZkAAACZERERkQAAkBkRmRmRCQCQGZGZmZEJAJAZkZmZkQkAkBmRmZmRCQCQGZGZmZEJAAAZEZkZkQAAAJkRERGRAAAAmRkRkZkAAACQmZmZCQAAAACQmQkAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "exit_portal"
+    }
+}

@@ -1,0 +1,1095 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+<variables>
+<variable type="KIND_SpriteKind">Message</variable>
+<variable type="KIND_SpriteKind">Exit</variable>
+</variables>
+<block id="`Gs%0B8z3zcFM*]vD-t^" type="function_definition">
+<mutation name="startCase" >
+<arg name="n" type="number" id="1xm6c98xsr4jyj6syqey5" />
+</mutation>
+<statement name="STACK">
+<block id="J5,i%~sL8rc6Ns~9!Ep{" type="sprites_destroy_all_sprites_of_kind">
+<value name="kind">
+<shadow type="spritekind">
+<field name="MEMBER">Message</field>
+</shadow>
+</value>
+<next>
+<block id="*^^;M}Ny2]D(.d2cQ@se" type="sprites_destroy_all_sprites_of_kind">
+<value name="kind">
+<shadow type="spritekind">
+<field name="MEMBER">Exit</field>
+</shadow>
+</value>
+<next>
+<block id="akzEcp-X/F(oFTP6P5;c" type="ajtacka_reset_clues">
+<next>
+<block id="1j_dsBT;Z89E*-@EIpdc" type="variables_set">
+<field name="VAR">notesRead</field>
+<value name="VALUE">
+<shadow type="math_number">
+<field name="NUM">0</field>
+</shadow>
+</value>
+<next>
+<block id="^WsPvN8no*MQD*u+S^KZ" type="controls_if">
+<mutation elseif="1" else="1" />
+<value name="IF0">
+<shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
+<block type="logic_compare">
+<field name="OP">EQ</field>
+<value name="A">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="argument_reporter_number">
+<field name="VALUE">n</field>
+</block>
+</value>
+<value name="B">
+<shadow type="math_number">
+<field name="NUM">1</field>
+</shadow>
+</value>
+</block>
+</value>
+<value name="IF1">
+<shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
+<block type="logic_compare">
+<field name="OP">EQ</field>
+<value name="A">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="argument_reporter_number">
+<field name="VALUE">n</field>
+</block>
+</value>
+<value name="B">
+<shadow type="math_number">
+<field name="NUM">2</field>
+</shadow>
+</value>
+</block>
+</value>
+<statement name="DO0">
+<block id="(aPzLEVTtw0=a`wSyNJC" type="set_current_tilemap">
+<value name="tilemap">
+<shadow type="tiles_tilemap_editor">
+<field name="tilemap">tilemap&#96;maze_d1&#96;</field>
+</shadow>
+</value>
+<next>
+<block id="h/nr;PTt_{|mpe0K~gCg" type="variables_set">
+<field name="VAR">floorTile</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="tileset_tile_picker">
+<field name="tile">maze_floor</field>
+</block>
+</value>
+<next>
+<block id="mM/3u]`2.iZprPhEj:c/" type="variables_set">
+<field name="VAR">cluesNeeded</field>
+<value name="VALUE">
+<shadow type="math_number">
+<field name="NUM">4</field>
+</shadow>
+</value>
+<next>
+<block id="WQh8J_{XHfz@cJ[~:mPo" type="variables_set">
+<field name="VAR">clueTexts</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="lists_create_with">
+<mutation items="4" />
+<value name="ADD0">
+<shadow type="text">
+<field name="TEXT">&#352;kr&#225;banec nad prav&#253;m kolem.</field>
+</shadow>
+</value>
+<value name="ADD1">
+<shadow type="text">
+<field name="TEXT">Prom&#225;&#269;klina pod kufrem.</field>
+</shadow>
+</value>
+<value name="ADD2">
+<shadow type="text">
+<field name="TEXT">N&#225;lepka hrdin&#367; ze Zootropolis.</field>
+</shadow>
+</value>
+<value name="ADD3">
+<shadow type="text">
+<field name="TEXT">SPZ je jin&#225; ne&#382; v hl&#225;&#353;en&#237;. Zlod&#283;j ji vym&#283;nil.</field>
+</shadow>
+</value>
+</block>
+</value>
+<next>
+<block id="`Q9=EOz2R`*uA(V[fzJ(" type="variables_set">
+<field name="VAR">noteTexts</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="lists_create_with">
+<mutation items="2" />
+<value name="ADD0">
+<shadow type="text">
+<field name="TEXT">&#352;vestka z policie&#58; Auto bylo naposledy vid&#283;t uprost&#345;ed &#269;tverce na map&#283;.</field>
+</shadow>
+</value>
+<value name="ADD1">
+<shadow type="text">
+<field name="TEXT">Pozn&#225;mka&#58; T&#345;i gar&#225;&#382;e vedle sebe&#44; a v &#382;&#225;dn&#233; nikdo neparkuje.</field>
+</shadow>
+</value>
+</block>
+</value>
+<next>
+<block id="d@nB@8-y.bhjWCb^g4M8" type="variables_set">
+<field name="VAR">closing</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="text">
+<field name="TEXT">Modr&#233; Porsche je nalezen&#233;. SPZ je jin&#225;&#44; ale &#353;kr&#225;banec&#44; prom&#225;&#269;klina i n&#225;lepka ho prozradily.</field>
+</block>
+</value>
+<next>
+<block id="txX{=yqxX99e~Ecq]Ya#" type="gameSplash">
+<mutation _expanded="1" />
+<value name="title">
+<shadow type="text">
+<field name="TEXT">P&#345;&#237;pad 1</field>
+</shadow>
+</value>
+<value name="subtitle">
+<shadow type="text">
+<field name="TEXT">Ukraden&#233; Porsche</field>
+</shadow>
+</value>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</statement>
+<statement name="DO1">
+<block id="}ko[K,pye2j][*)lhM%!" type="set_current_tilemap">
+<value name="tilemap">
+<shadow type="tiles_tilemap_editor">
+<field name="tilemap">tilemap&#96;maze_d2&#96;</field>
+</shadow>
+</value>
+<next>
+<block id="{.N[y6?/Dn2}?{kv]Rbb" type="variables_set">
+<field name="VAR">floorTile</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="tileset_tile_picker">
+<field name="tile">office_floor</field>
+</block>
+</value>
+<next>
+<block id="!NE@.N/}EvCs~%k5_o#$" type="variables_set">
+<field name="VAR">cluesNeeded</field>
+<value name="VALUE">
+<shadow type="math_number">
+<field name="NUM">5</field>
+</shadow>
+</value>
+<next>
+<block id="!E~pnx`_0ewjr6X$JX]W" type="variables_set">
+<field name="VAR">clueTexts</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="lists_create_with">
+<mutation items="5" />
+<value name="ADD0">
+<shadow type="text">
+<field name="TEXT">V&#353;echny p&#345;&#237;sp&#283;vky vy&#353;ly p&#345;esn&#283; v 10&#58;00.</field>
+</shadow>
+</value>
+<value name="ADD1">
+<shadow type="text">
+<field name="TEXT">Text je bez chyb&#44; ale Fox je dyslektik. To nepsal on.</field>
+</shadow>
+</value>
+<value name="ADD2">
+<shadow type="text">
+<field name="TEXT">Na zvonc&#237;ch je jedin&#233; samotn&#233; mu&#382;sk&#233; jm&#233;no&#58; Kry&#353;tof Kopeck&#253;.</field>
+</shadow>
+</value>
+<value name="ADD3">
+<shadow type="text">
+<field name="TEXT">V sobotu z&#225;me&#269;n&#237;ci nepracuj&#237;.</field>
+</shadow>
+</value>
+<value name="ADD4">
+<shadow type="text">
+<field name="TEXT">Kl&#237;&#269; je zasunut&#253; mezi cihlami na ulici.</field>
+</shadow>
+</value>
+</block>
+</value>
+<next>
+<block id="v`~Y{9d%ohOR-`L]CCP*" type="variables_set">
+<field name="VAR">noteTexts</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="lists_create_with">
+<mutation items="2" />
+<value name="ADD0">
+<shadow type="text">
+<field name="TEXT">Pan&#237; Dr&#225;bov&#225;&#58; Pana Kopeck&#233;ho jsem nevid&#283;la u&#382; t&#345;i t&#253;dny.</field>
+</shadow>
+</value>
+<value name="ADD1">
+<shadow type="text">
+<field name="TEXT">Pozn&#225;mka&#58; Z&#225;me&#269;n&#237;k u bytu m&#283;l pap&#237;ry s logem new ID.</field>
+</shadow>
+</value>
+</block>
+</value>
+<next>
+<block id="mIspXh61~7U5BIbe=(DD" type="variables_set">
+<field name="VAR">closing</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="text">
+<field name="TEXT">Fox94 nikam neodjel. Zpr&#225;vy za n&#283;j psal n&#283;kdo jin&#253;. V&#237;me&#44; kde ho hledat.</field>
+</block>
+</value>
+<next>
+<block id="SM/wEkWbZJwR(.pPBUsk" type="gameSplash">
+<mutation _expanded="1" />
+<value name="title">
+<shadow type="text">
+<field name="TEXT">P&#345;&#237;pad 2</field>
+</shadow>
+</value>
+<value name="subtitle">
+<shadow type="text">
+<field name="TEXT">Ztracen&#253; hr&#225;&#269; Fox94</field>
+</shadow>
+</value>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</statement>
+<statement name="ELSE">
+<block id="KMqD]0N1TnNhr+-=Xl?R" type="set_current_tilemap">
+<value name="tilemap">
+<shadow type="tiles_tilemap_editor">
+<field name="tilemap">tilemap&#96;maze_d3&#96;</field>
+</shadow>
+</value>
+<next>
+<block id="kqc)Q*,H~.rVq@`PLdN_" type="variables_set">
+<field name="VAR">floorTile</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="tileset_tile_picker">
+<field name="tile">lab_floor</field>
+</block>
+</value>
+<next>
+<block id="@s/9zY[UO}GfY(N]USgT" type="variables_set">
+<field name="VAR">cluesNeeded</field>
+<value name="VALUE">
+<shadow type="math_number">
+<field name="NUM">4</field>
+</shadow>
+</value>
+<next>
+<block id="yU/):PIq/Q79W.5Z-bRb" type="variables_set">
+<field name="VAR">clueTexts</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="lists_create_with">
+<mutation items="4" />
+<value name="ADD0">
+<shadow type="text">
+<field name="TEXT">Na prahu le&#382;&#237; bal&#237;&#269;ek se zaheslovan&#253;m pam&#283;&#357;ov&#253;m diskem.</field>
+</shadow>
+</value>
+<value name="ADD1">
+<shadow type="text">
+<field name="TEXT">Vzkaz&#58; Do rukou Valeriana Drakea. Julie Haklov&#225;.</field>
+</shadow>
+</value>
+<value name="ADD2">
+<shadow type="text">
+<field name="TEXT">Heslo je p&#345;ezd&#237;vka&#44; kterou Julie &#345;&#237;kala dce&#345;i.</field>
+</shadow>
+</value>
+<value name="ADD3">
+<shadow type="text">
+<field name="TEXT">Na disku jsou dv&#283; slo&#382;ky&#58; Sofie a new ID.</field>
+</shadow>
+</value>
+</block>
+</value>
+<next>
+<block id="3]pC)y`Wbs8l.WY91Na9" type="variables_set">
+<field name="VAR">noteTexts</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="lists_create_with">
+<mutation items="2" />
+<value name="ADD0">
+<shadow type="text">
+<field name="TEXT">Ben&#58; Disk je za&#353;ifrovan&#253;. Bez hesla se dovnit&#345; nedostaneme.</field>
+</shadow>
+</value>
+<value name="ADD1">
+<shadow type="text">
+<field name="TEXT">Sofie&#58; Maminka mi &#345;&#237;kala Sof&#225;tor.</field>
+</shadow>
+</value>
+</block>
+</value>
+<next>
+<block id="!*Hd$C+$x_N0#3p^m10s" type="variables_set">
+<field name="VAR">closing</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="text">
+<field name="TEXT">Heslo je Sof&#225;tor. Disk se otev&#345;el.</field>
+</block>
+</value>
+<next>
+<block id="eljA^kfk-ox77ha}zGWf" type="gameSplash">
+<mutation _expanded="1" />
+<value name="title">
+<shadow type="text">
+<field name="TEXT">P&#345;&#237;pad 3</field>
+</shadow>
+</value>
+<value name="subtitle">
+<shadow type="text">
+<field name="TEXT">Disk na prahu</field>
+</shadow>
+</value>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</statement>
+<next>
+<block id="]?vi55TTC6a1-/:#i).^" type="variables_set">
+<field name="VAR">start</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="lists_index_get">
+<value name="LIST">
+<block type="mapgettilestype">
+<value name="tile">
+<shadow type="tileset_tile_picker">
+<field name="tile">marker_start</field>
+</shadow>
+</value>
+</block>
+</value>
+<value name="INDEX">
+<shadow type="math_number">
+<field name="NUM">0</field>
+</shadow>
+</value>
+</block>
+</value>
+<next>
+<block id="vr!avmTn]95RXUg*jEWe" type="mapplaceontile">
+<value name="sprite">
+<shadow type="variables_get">
+<field name="VAR">valerian</field>
+</shadow>
+</value>
+<value name="loc">
+<shadow type="mapgettile"/>
+<block type="variables_get">
+<field name="VAR">start</field>
+</block>
+</value>
+<next>
+<block id="=%X)[gOnz.].wz5:67-V" type="mapsettileat">
+<value name="loc">
+<shadow type="mapgettile"/>
+<block type="variables_get">
+<field name="VAR">start</field>
+</block>
+</value>
+<value name="tile">
+<shadow type="tileset_tile_picker"/>
+<block type="variables_get">
+<field name="VAR">floorTile</field>
+</block>
+</value>
+<next>
+<block id="D$OqrP*6S6olFP{ZT=JA" type="pxt_controls_for_of">
+<value name="LIST">
+<block type="mapgettilestype">
+<value name="tile">
+<shadow type="tileset_tile_picker">
+<field name="tile">marker_clue</field>
+</shadow>
+</value>
+</block>
+</value>
+<value name="VAR">
+<block type="variables_get_reporter">
+<mutation duplicateondrag="true" />
+<field name="VAR">loc</field>
+</block>
+</value>
+<statement name="DO">
+<block id="?:#xB|$L_$lrTBjzIPzv" type="ajtacka_add_clue">
+<field name="behavior">ClueBehavior.Glowing</field>
+<value name="location">
+<shadow type="mapgettile"/>
+<block type="variables_get">
+<field name="VAR">loc</field>
+</block>
+</value>
+<next>
+<block id="z(j?eB,Gq!t]wQkQq}3j" type="mapsettileat">
+<value name="loc">
+<shadow type="mapgettile"/>
+<block type="variables_get">
+<field name="VAR">loc</field>
+</block>
+</value>
+<value name="tile">
+<shadow type="tileset_tile_picker"/>
+<block type="variables_get">
+<field name="VAR">floorTile</field>
+</block>
+</value>
+</block>
+</next>
+</block>
+</statement>
+<next>
+<block id="[+b)j+EIHN^lH~ZrWG~7" type="pxt_controls_for_of">
+<value name="LIST">
+<block type="mapgettilestype">
+<value name="tile">
+<shadow type="tileset_tile_picker">
+<field name="tile">marker_message</field>
+</shadow>
+</value>
+</block>
+</value>
+<value name="VAR">
+<block type="variables_get_reporter">
+<mutation duplicateondrag="true" />
+<field name="VAR">loc2</field>
+</block>
+</value>
+<statement name="DO">
+<block id="R4aNW.c1USoI=_A+lb@)" type="variables_set">
+<field name="VAR">note</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="spritescreate">
+<value name="img">
+<shadow type="screen_image_picker">
+<field name="img">assets.image&#96;cipher_message&#96;</field>
+</shadow>
+</value>
+<value name="kind">
+<shadow type="spritekind">
+<field name="MEMBER">Message</field>
+</shadow>
+</value>
+</block>
+</value>
+<next>
+<block id="#8GxZoc^[p-VZzRX+,m)" type="mapplaceontile">
+<value name="sprite">
+<shadow type="variables_get">
+<field name="VAR">note</field>
+</shadow>
+</value>
+<value name="loc">
+<shadow type="mapgettile"/>
+<block type="variables_get">
+<field name="VAR">loc2</field>
+</block>
+</value>
+<next>
+<block id="Pn,U!QR,C0FJ0E/LF#dH" type="mapsettileat">
+<value name="loc">
+<shadow type="mapgettile"/>
+<block type="variables_get">
+<field name="VAR">loc2</field>
+</block>
+</value>
+<value name="tile">
+<shadow type="tileset_tile_picker"/>
+<block type="variables_get">
+<field name="VAR">floorTile</field>
+</block>
+</value>
+</block>
+</next>
+</block>
+</next>
+</block>
+</statement>
+<next>
+<block id="#DVsU3V=y?`aM{[`wx/u" type="pxt_controls_for_of">
+<value name="LIST">
+<block type="mapgettilestype">
+<value name="tile">
+<shadow type="tileset_tile_picker">
+<field name="tile">marker_exit</field>
+</shadow>
+</value>
+</block>
+</value>
+<value name="VAR">
+<block type="variables_get_reporter">
+<mutation duplicateondrag="true" />
+<field name="VAR">loc3</field>
+</block>
+</value>
+<statement name="DO">
+<block id="m*(Z}zf=*{h{l(-C3Bz^" type="variables_set">
+<field name="VAR">portal</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="spritescreate">
+<value name="img">
+<shadow type="screen_image_picker">
+<field name="img">assets.image&#96;exit_portal&#96;</field>
+</shadow>
+</value>
+<value name="kind">
+<shadow type="spritekind">
+<field name="MEMBER">Exit</field>
+</shadow>
+</value>
+</block>
+</value>
+<next>
+<block id=")BW4:IOix)AtAaXD3y-Z" type="mapplaceontile">
+<value name="sprite">
+<shadow type="variables_get">
+<field name="VAR">portal</field>
+</shadow>
+</value>
+<value name="loc">
+<shadow type="mapgettile"/>
+<block type="variables_get">
+<field name="VAR">loc3</field>
+</block>
+</value>
+<next>
+<block id="zB[V/B@to_nPyme}$Dvh" type="mapsettileat">
+<value name="loc">
+<shadow type="mapgettile"/>
+<block type="variables_get">
+<field name="VAR">loc3</field>
+</block>
+</value>
+<value name="tile">
+<shadow type="tileset_tile_picker"/>
+<block type="variables_get">
+<field name="VAR">floorTile</field>
+</block>
+</value>
+</block>
+</next>
+</block>
+</next>
+</block>
+</statement>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</statement>
+<comment pinned="false">Prepares one case&#58; which maze&#44; how many clues&#44; what the clues and the witnesses say</comment>
+</block>
+<block id=";imC#m5A=U)C:aFdZ_e6" type="ajtacka_on_clue_found">
+<statement name="HANDLER">
+<block id="{@G1Yb?fd5F|:m+%IJ?*" type="ajtacka_show_dialog">
+<field name="hero">DetectiveHero.Valerian</field>
+<value name="text">
+<block type="lists_index_get">
+<value name="LIST">
+<block type="variables_get">
+<field name="VAR">clueTexts</field>
+</block>
+</value>
+<value name="INDEX">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="math_arithmetic">
+<field name="OP">MINUS</field>
+<value name="A">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="ajtacka_clues_found">
+</block>
+</value>
+<value name="B">
+<shadow type="math_number">
+<field name="NUM">1</field>
+</shadow>
+</value>
+</block>
+</value>
+</block>
+</value>
+<next>
+<block id="!F~L!#cQTVJ!e##XD-%|" type="controls_if">
+<mutation elseif="0" else="0" />
+<value name="IF0">
+<shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
+<block type="ajtacka_enough_clues">
+<value name="needed">
+<shadow type="math_number_minmax">
+<mutation min="0" max="50" label="Needed" />
+<field name="SLIDER">0</field></shadow>
+<block type="variables_get">
+<field name="VAR">cluesNeeded</field>
+</block>
+</value>
+</block>
+</value>
+<statement name="DO0">
+<block id="hJ=()(h)tAM;K@w2/V:P" type="ajtacka_show_dialog">
+<field name="hero">DetectiveHero.Valerian</field>
+<value name="text">
+<shadow type="text">
+<field name="TEXT">To je v&#353;echno. Te&#271; k v&#253;chodu a p&#345;&#237;pad uzav&#345;u.</field>
+</shadow>
+</value>
+</block>
+</statement>
+</block>
+</next>
+</block>
+</statement>
+<comment pinned="false">Every clue says what it is. The text is chosen by how many clues Valerian already has</comment>
+</block>
+<block id="hz%Rb8f+Ko1yB8f4+CZ=" type="spritesoverlap">
+<value name="kind">
+<shadow type="spritekind">
+<field name="MEMBER">Player</field>
+</shadow>
+</value>
+<value name="otherKind">
+<shadow type="spritekind">
+<field name="MEMBER">Message</field>
+</shadow>
+</value>
+<value name="HANDLER_DRAG_PARAM_sprite">
+<block type="argument_reporter_custom">
+<mutation typename="Sprite" duplicateondrag="true" />
+<field name="VALUE">player</field>
+</block>
+</value>
+<value name="HANDLER_DRAG_PARAM_otherSprite">
+<block type="argument_reporter_custom">
+<mutation typename="Sprite" duplicateondrag="true" />
+<field name="VALUE">note</field>
+</block>
+</value>
+<statement name="HANDLER">
+<block id="(tL)_hZO$%V!_X[vL8i;" type="spritedestroy">
+<value name="sprite">
+<block type="variables_get">
+<field name="VAR">note</field>
+</block>
+</value>
+<next>
+<block id="HR~dXh41(63`Rf0A2DFN" type="controls_if">
+<mutation elseif="0" else="0" />
+<value name="IF0">
+<shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
+<block type="logic_compare">
+<field name="OP">LT</field>
+<value name="A">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="variables_get">
+<field name="VAR">notesRead</field>
+</block>
+</value>
+<value name="B">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="lists_length">
+<value name="VALUE">
+<block type="variables_get">
+<field name="VAR">noteTexts</field>
+</block>
+</value>
+</block>
+</value>
+</block>
+</value>
+<statement name="DO0">
+<block id="|PWh9{q[b68-bU|@QM,u" type="ajtacka_show_dialog">
+<field name="hero">DetectiveHero.Valerian</field>
+<value name="text">
+<block type="lists_index_get">
+<value name="LIST">
+<block type="variables_get">
+<field name="VAR">noteTexts</field>
+</block>
+</value>
+<value name="INDEX">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="variables_get">
+<field name="VAR">notesRead</field>
+</block>
+</value>
+</block>
+</value>
+</block>
+</statement>
+<next>
+<block id="S{lh)o[pZKg8nK[r4X#~" type="variables_change">
+<field name="VAR">notesRead</field>
+<value name="VALUE">
+<shadow type="math_number">
+<field name="NUM">1</field>
+</shadow>
+</value>
+</block>
+</next>
+</block>
+</next>
+</block>
+</statement>
+<comment pinned="false">Witness notes&#58; a hint&#44; each one only once</comment>
+</block>
+<block id="uSr/;!Qx=:F^[NsfSauU" type="spritesoverlap">
+<value name="kind">
+<shadow type="spritekind">
+<field name="MEMBER">Player</field>
+</shadow>
+</value>
+<value name="otherKind">
+<shadow type="spritekind">
+<field name="MEMBER">Exit</field>
+</shadow>
+</value>
+<value name="HANDLER_DRAG_PARAM_sprite">
+<block type="argument_reporter_custom">
+<mutation typename="Sprite" duplicateondrag="true" />
+<field name="VALUE">player</field>
+</block>
+</value>
+<value name="HANDLER_DRAG_PARAM_otherSprite">
+<block type="argument_reporter_custom">
+<mutation typename="Sprite" duplicateondrag="true" />
+<field name="VALUE">portal</field>
+</block>
+</value>
+<statement name="HANDLER">
+<block id="jVrp@HPb~#z#m-V-M}uv" type="controls_if">
+<mutation elseif="1" else="0" />
+<value name="IF0">
+<shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
+<block type="ajtacka_enough_clues">
+<value name="needed">
+<shadow type="math_number_minmax">
+<mutation min="0" max="50" label="Needed" />
+<field name="SLIDER">0</field></shadow>
+<block type="variables_get">
+<field name="VAR">cluesNeeded</field>
+</block>
+</value>
+</block>
+</value>
+<value name="IF1">
+<shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
+<block type="logic_compare">
+<field name="OP">GT</field>
+<value name="A">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="arcade_game_runtime">
+</block>
+</value>
+<value name="B">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="variables_get">
+<field name="VAR">exitHintUntil</field>
+</block>
+</value>
+</block>
+</value>
+<statement name="DO0">
+<block id="KKpHdO$hx505?=95?)7y" type="ajtacka_show_dialog">
+<field name="hero">DetectiveHero.Valerian</field>
+<value name="text">
+<block type="variables_get">
+<field name="VAR">closing</field>
+</block>
+</value>
+<next>
+<block id="=Ns2{z:DYW.gx3gterQ7" type="controls_if">
+<mutation elseif="0" else="1" />
+<value name="IF0">
+<shadow type="logic_boolean"><field name="BOOL">TRUE</field></shadow>
+<block type="logic_compare">
+<field name="OP">EQ</field>
+<value name="A">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="variables_get">
+<field name="VAR">caseNumber</field>
+</block>
+</value>
+<value name="B">
+<shadow type="math_number">
+<field name="NUM">3</field>
+</shadow>
+</value>
+</block>
+</value>
+<statement name="DO0">
+<block id="`hQVZvW/xlY)=y7nolk2" type="game_setgameovermessage">
+<value name="win">
+<shadow type="toggleWinLose">
+<field name="win">true</field>
+</shadow>
+</value>
+<value name="message">
+<shadow type="text">
+<field name="TEXT">V&#353;echny t&#345;i p&#345;&#237;pady jsou vy&#345;e&#353;en&#233;!</field>
+</shadow>
+</value>
+<next>
+<block id="_ku[JlXBYV:|7]w2MDWl" type="gameOver2">
+<value name="win">
+<shadow type="toggleWinLose">
+<field name="win">true</field>
+</shadow>
+</value>
+</block>
+</next>
+</block>
+</statement>
+<statement name="ELSE">
+<block id="h3a~4atr%Ug3Bph4`R+9" type="variables_change">
+<field name="VAR">caseNumber</field>
+<value name="VALUE">
+<shadow type="math_number">
+<field name="NUM">1</field>
+</shadow>
+</value>
+<next>
+<block id="fHbM{_o.=`,tsqNL(7FL" type="function_call">
+<mutation name="startCase" >
+<arg name="n" type="number" id="1xm6c98xsr4jyj6syqey5" />
+</mutation>
+<value name="1xm6c98xsr4jyj6syqey5">
+<block type="variables_get">
+<field name="VAR">caseNumber</field>
+</block>
+</value>
+</block>
+</next>
+</block>
+</statement>
+</block>
+</next>
+</block>
+</statement>
+<statement name="DO1">
+<block id="ag$^Q{x41W5@MeJv)..b" type="variables_set">
+<field name="VAR">exitHintUntil</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="math_arithmetic">
+<field name="OP">ADD</field>
+<value name="A">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="arcade_game_runtime">
+</block>
+</value>
+<value name="B">
+<shadow type="math_number">
+<field name="NUM">2500</field>
+</shadow>
+</value>
+</block>
+</value>
+<next>
+<block id="@.FhO_rKx4SnX6QV`b;O" type="spritesaytext">
+<mutation _expanded="2" />
+<value name="this">
+<shadow type="variables_get">
+<field name="VAR">valerian</field>
+</shadow>
+</value>
+<value name="text">
+<shadow type="text"><field name="TEXT"></field></shadow>
+<block type="text_join">
+<mutation items="2" />
+<value name="ADD0">
+<shadow type="text">
+<field name="TEXT">Je&#353;t&#283; chyb&#237; stopy&#58; </field>
+</shadow>
+</value>
+<value name="ADD1">
+<shadow type="text"><field name="TEXT"></field></shadow>
+<block type="math_arithmetic">
+<field name="OP">MINUS</field>
+<value name="A">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="variables_get">
+<field name="VAR">cluesNeeded</field>
+</block>
+</value>
+<value name="B">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="ajtacka_clues_found">
+</block>
+</value>
+</block>
+</value>
+</block>
+</value>
+<value name="timeOnScreen">
+<shadow type="timePicker">
+<field name="ms">1500</field>
+</shadow>
+</value>
+<value name="animated">
+<shadow type="logic_boolean">
+<field name="BOOL">FALSE</field>
+</shadow>
+</value>
+</block>
+</next>
+</block>
+</statement>
+</block>
+</statement>
+<comment pinned="false">The exit closes the case&#44; but only when every clue is found</comment>
+</block>
+<block id="xRRgvHNlG#rZ^u`HECiY" type="pxt-on-start">
+<statement name="HANDLER">
+<block id="l{Sq#-TR7L4z3`DTm9Pw" type="gamesetbackgroundcolor">
+<value name="color">
+<shadow type="colorindexpicker">
+<field name="index">15</field>
+</shadow>
+</value>
+<next>
+<block id="!nynZj0fE6-5e(=pchnB" type="variables_set">
+<field name="VAR">valerian</field>
+<value name="VALUE">
+<shadow type="math_number"><field name="NUM">0</field></shadow>
+<block type="ajtacka_create_detective">
+<field name="hero">DetectiveHero.Valerian</field>
+<field name="look">DetectiveLook.TopDown</field>
+</block>
+</value>
+<next>
+<block id="Cvl=?Gk1XzRF+ffZ4`?k" type="game_control_sprite">
+<mutation _expanded="2" />
+<value name="sprite">
+<shadow type="variables_get">
+<field name="VAR">valerian</field>
+</shadow>
+</value>
+<value name="vx">
+<shadow type="spriteSpeedPicker">
+<field name="speed">70</field>
+</shadow>
+</value>
+<value name="vy">
+<shadow type="spriteSpeedPicker">
+<field name="speed">70</field>
+</shadow>
+</value>
+<next>
+<block id="Gzbrx)8:C%W`H)xRo^nf" type="camerafollow">
+<value name="sprite">
+<shadow type="variables_get">
+<field name="VAR">valerian</field>
+</shadow>
+</value>
+<next>
+<block id="q%dU53vK.+^:5pIl$d9_" type="variables_set">
+<field name="VAR">caseNumber</field>
+<value name="VALUE">
+<shadow type="math_number">
+<field name="NUM">1</field>
+</shadow>
+</value>
+<next>
+<block id="Ox]y+MTJr!$apj^rdBTk" type="function_call">
+<mutation name="startCase" >
+<arg name="n" type="number" id="1xm6c98xsr4jyj6syqey5" />
+</mutation>
+<value name="1xm6c98xsr4jyj6syqey5">
+<block type="variables_get">
+<field name="VAR">caseNumber</field>
+</block>
+</value>
+<next>
+<block id="0Ms^:Z?b)(bfwoe:e(:D" type="ajtacka_show_dialog">
+<field name="hero">DetectiveHero.Valerian</field>
+<value name="text">
+<shadow type="text">
+<field name="TEXT">T&#345;i p&#345;&#237;pady&#44; &#382;&#225;dn&#253; pod&#345;&#237;zen&#253; a &#353;&#233;f po&#345;&#225;d ve vlaku. Do pr&#225;ce.</field>
+</shadow>
+</value>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</next>
+</block>
+</statement>
+</block>
+</xml>

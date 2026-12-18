@@ -1,0 +1,21 @@
+{
+    "name": "valerian-pripady-v-bludisti",
+    "version": "1.0.0",
+    "description": "Valerian a tři případy v bludišti – ukázková varianta (bludiště s případy)",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md",
+        "custom.ts",
+        "tilemap.g.jres",
+        "tilemap.g.ts",
+        "images.g.jres",
+        "images.g.ts"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
